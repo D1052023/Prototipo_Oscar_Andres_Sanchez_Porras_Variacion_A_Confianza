@@ -1,0 +1,37 @@
+{
+  "catalog_notice": "Políticas ficticias para el prototipo CaféClaro. No representan normas reales de ninguna empresa.",
+  "policies": [
+    {
+      "policy_id": "POL-01",
+      "version": "1.0",
+      "effective_date": "2025-03-01",
+      "source_name": "Catálogo normativo simulado POL-01 (línea v1) — Manual de experiencia Café Origen, beneficios de lealtad",
+      "name": "Beneficio de lealtad en taza",
+      "channels": ["digital", "tienda", "app", "kiosco"],
+      "eligible_tiers": ["oro", "platino"],
+      "promo_codes": ["ORIGEN10"],
+      "promo_required": false,
+      "benefit_type": "discount_percent",
+      "discount_percent": 10,
+      "benefit_label": "10 % de descuento en productos de origen elegibles",
+      "precedence_rank": 2,
+      "notes": "Aplica por estado oro o platino en cualquier canal. En operación normal cede ante POL-02 si ambas coinciden y el escenario de conflicto está apagado."
+    },
+    {
+      "policy_id": "POL-02",
+      "version": "2.0",
+      "effective_date": "2026-01-15",
+      "source_name": "Catálogo normativo simulado POL-02 (línea v2) — Política comercial digital Origen+",
+      "name": "Promoción digital Origen+",
+      "channels": ["digital", "app"],
+      "eligible_tiers": ["bronce", "plata", "oro", "platino", "nuevo"],
+      "promo_codes": ["ORIGENPLUS"],
+      "promo_required": true,
+      "benefit_type": "discount_percent",
+      "discount_percent": 15,
+      "benefit_label": "15 % de descuento en canal digital o app con el código ORIGENPLUS",
+      "precedence_rank": 1,
+      "notes": "Exige el código ORIGENPLUS. Su rango de precedencia es 1 solo cuando simulate_policy_conflict es false."
+    }
+  ]
+}

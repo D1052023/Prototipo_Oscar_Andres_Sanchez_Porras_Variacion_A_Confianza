@@ -1,0 +1,17 @@
+{
+  "channel": "app",
+  "store_id": "CO-CLO-007",
+  "customer_tier_or_status": "platino",
+  "promo_code": "ORIGEN10",
+  "items": [
+    {
+      "sku": "BEBIDA-TINTO",
+      "name": "Tinto de origen",
+      "quantity": 1,
+      "unit_price_cop": 6000
+    }
+  ],
+  "compensation_request_cop": 25000,
+  "simulate_policy_conflict": false,
+  "appeal_requested": false
+}

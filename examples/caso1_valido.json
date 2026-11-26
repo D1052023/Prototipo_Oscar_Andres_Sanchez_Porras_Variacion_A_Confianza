@@ -1,0 +1,17 @@
+{
+  "channel": "tienda",
+  "store_id": "CO-BOG-001",
+  "customer_tier_or_status": "oro",
+  "promo_code": "ORIGEN10",
+  "items": [
+    {
+      "sku": "CAFE-HUILA-250",
+      "name": "Café de origen Huila 250 g",
+      "quantity": 2,
+      "unit_price_cop": 28000
+    }
+  ],
+  "compensation_request_cop": 0,
+  "simulate_policy_conflict": false,
+  "appeal_requested": false
+}

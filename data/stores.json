@@ -1,0 +1,29 @@
+{
+  "catalog_notice": "Tiendas ficticias de la cadena simulada Café Origen. No corresponden a locales reales.",
+  "stores": [
+    {
+      "store_id": "CO-BOG-001",
+      "name": "Café Origen Chapinero",
+      "city": "Bogotá",
+      "format": "tienda"
+    },
+    {
+      "store_id": "CO-MED-014",
+      "name": "Café Origen Laureles",
+      "city": "Medellín",
+      "format": "tienda"
+    },
+    {
+      "store_id": "CO-CLO-007",
+      "name": "Café Origen Granada",
+      "city": "Cali",
+      "format": "tienda"
+    },
+    {
+      "store_id": "CO-BAQ-003",
+      "name": "Café Origen El Prado",
+      "city": "Barranquilla",
+      "format": "tienda"
+    }
+  ]
+}

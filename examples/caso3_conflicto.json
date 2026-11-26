@@ -1,0 +1,17 @@
+{
+  "channel": "digital",
+  "store_id": "CO-MED-014",
+  "customer_tier_or_status": "oro",
+  "promo_code": "ORIGENPLUS",
+  "items": [
+    {
+      "sku": "CAFE-ANTIOQUIA-500",
+      "name": "Café de origen Antioquia 500 g",
+      "quantity": 1,
+      "unit_price_cop": 46000
+    }
+  ],
+  "compensation_request_cop": 0,
+  "simulate_policy_conflict": true,
+  "appeal_requested": false
+}

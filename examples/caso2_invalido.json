@@ -1,0 +1,10 @@
+{
+  "channel": "digital",
+  "store_id": "CO-BOG-001",
+  "customer_tier_or_status": "oro",
+  "promo_code": "ORIGEN10",
+  "items": [],
+  "compensation_request_cop": -5000,
+  "simulate_policy_conflict": false,
+  "appeal_requested": false
+}
